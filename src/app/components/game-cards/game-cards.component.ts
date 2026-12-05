@@ -20,6 +20,13 @@ interface Game {
 export class GameCardsComponent {
   readonly games: Game[] = [
     {
+      name: 'The Shirtless Alibi',
+      status: 'Closed beta',
+      description: 'A murder-mystery logic puzzle. Read the clues, place the suspects and work out who was alone with the victim. 80 cases, every one solvable by pure deduction.',
+      icon: '/games/the-shirtless-alibi.png',
+      privacyPolicy: '/the-shirtless-alibi/privacy-policy/'
+    },
+    {
       name: 'Color Blocks',
       status: 'Closed beta',
       description: 'A colour-sorting puzzle game. Sort the messy, entangled containers by colour to proceed to the next level!',
